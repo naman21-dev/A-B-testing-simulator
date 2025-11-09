@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A/B Testing Simulator </title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🧪 A/B Testing Simulator </h1>
+    <!-- <p>Frontend Internship Project - Wingify</p> -->
+  </header>
+
+  <div class="container">
+    <div class="version" id="experiment"></div>
+
+    <div class="dashboard">
+      <h2>📊 Experiment Dashboard</h2>
+      <p id="stats"></p>
+      <canvas id="resultChart"></canvas>
+      <button class="reset-btn" onclick="resetData()">Reset Experiment</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
